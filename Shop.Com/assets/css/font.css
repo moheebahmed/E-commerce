@@ -1,0 +1,120 @@
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Regular.otf') format('opentype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Bold.otf') format('opentype');
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Light.otf') format('opentype');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Italic.otf') format('opentype');
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Medium.otf') format('opentype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/Satoshi-Black.otf') format('opentype');
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Regular Oblique */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-regularoblique.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* Medium */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* DemiBold */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-demibold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* DemiBold Oblique */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-demiboldoblique.otf') format('opentype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* Bold */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Bold Oblique */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-boldoblique.otf') format('opentype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* ExtraBold */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-extrabold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-extraboldoblique.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-heavy.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../fonts/Fontspring-DEMO-integralcf-heavyoblique.otf') format('opentype');
+    font-weight: 900;
+    font-style: italic;
+}
